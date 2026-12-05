@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#003B66">
+<title>ООО УК «ДЕКОМ-1» — управляющая компания, Архангельск</title>
+<meta name="description" content="УК «ДЕКОМ-1», Архангельск: оплата ЖКУ по QR-коду, показания счётчиков, аварийная служба 24/7.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--n:#003B66;--d:#002B4D;--b:#4772B8;--s:#E8EFF7;--r:#1B4F8A;--bd:#C8D6E8;--t:#0f2336;--ht:calc(68px + env(safe-area-inset-top,0px))}
+*,::before,::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;overflow-x:hidden;-webkit-text-size-adjust:100%}
+body{margin:0;padding-top:var(--ht);overflow-x:hidden;font:400 16px/1.55 Manrope,system-ui,sans-serif;color:var(--t);background:var(--s);overflow-wrap:break-word}
+body.lock{overflow:hidden}
+h1,h2,h3,p{margin:0;overflow-wrap:break-word}
+h1,h2,.os{font-family:Oswald,'Arial Narrow',Impact,sans-serif;font-weight:700;color:var(--n);line-height:1.15}
+h2{font-size:clamp(25px,6vw,36px);margin-bottom:8px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.c{max-width:1180px;margin:0 auto;padding:0 16px}
+section{padding:48px 0}
+[id]{scroll-margin-top:calc(var(--ht) + 8px)}
+.alt{background:#DCE6F3}
+.lead{margin-bottom:24px;color:#4a5c6e}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--ht);padding-top:env(safe-area-inset-top,0px);background:#fff;box-shadow:0 1px 12px rgba(0,59,102,.14)}
+header .c{height:68px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.lo{display:flex;align-items:center;gap:7px;text-decoration:none;color:var(--n);flex:0 1 auto}
+.lo svg{width:54px;height:30px;flex:none}
+.lo b{display:block;font:700 16px/1.05 Oswald,'Arial Narrow',sans-serif;white-space:nowrap}
+.lo small{display:block;font-size:9.5px;line-height:1.2;color:var(--b);font-weight:600;margin-top:2px}
+.hp{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--n);flex:none;margin-left:auto}
+.hp i{width:44px;height:44px;border-radius:50%;background:var(--r);display:grid;place-items:center}
+.hp svg{width:22px;height:22px;fill:#fff}
+.hpt{display:none;line-height:1.2}
+.hpt small{display:block;color:var(--r);font-weight:700;font-size:11px}
+.hpt b{font-size:15px;white-space:nowrap}
+.bg{width:44px;height:44px;border:0;background:var(--n);border-radius:10px;display:grid;place-content:center;gap:5px;cursor:pointer;position:relative;z-index:70;flex:none}
+.bg i{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:.3s}
+body.lock .bg i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body.lock .bg i:nth-child(2){opacity:0}
+body.lock .bg i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+nav{position:fixed;top:0;right:0;bottom:0;width:min(84vw,330px);background:#fff;transform:translateX(105%);transition:transform .3s;padding:calc(var(--ht) + 8px) 16px 24px;display:flex;flex-direction:column;gap:2px;z-index:60;overflow-y:auto;box-shadow:-8px 0 24px rgba(0,0,0,.2)}
+nav.open,body.lock nav{transform:none}
+nav a{display:flex;align-items:center;min-height:48px;padding:0 12px;border-radius:10px;text-decoration:none;font-weight:600;color:var(--n)}
+nav a:active{background:var(--s)}
+nav .nph{color:var(--r);margin-top:8px;border-top:1px solid #e1e9f3;border-radius:0}
+.ov{position:fixed;inset:0;background:rgba(0,20,40,.5);opacity:0;pointer-events:none;transition:.3s;z-index:55}
+body.lock .ov{opacity:1;pointer-events:auto}
+@media(min-width:992px){
+.bg,.ov,nav .nph{display:none}
+nav{position:static;transform:none;flex-direction:row;width:auto;padding:0;box-shadow:none;overflow:visible;gap:0;background:none}
+nav a{min-height:44px;padding:0 9px;font-size:13.5px}
+.lo svg{width:72px;height:40px}.lo b{font-size:23px}.lo small{font-size:10px}}
+@media(min-width:1200px){.hpt{display:block}nav a{padding:0 12px;font-size:14.5px}}
+/* buttons */
+.b{display:flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;border-radius:12px;font:700 16px/1.3 Manrope,sans-serif;text-align:center;text-decoration:none;border:2px solid transparent;cursor:pointer;color:#fff;width:100%}
+.b.r{background:var(--r)}.b.n{background:var(--n)}.b.bl{background:var(--r)}
+.b.o{background:#fff;color:var(--n);border-color:var(--n)}
+.b:disabled{opacity:.6}
+.lk{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--b);word-break:break-all}
+.tel{display:inline-flex;align-items:center;min-height:44px;font:700 22px/1 Oswald,'Arial Narrow',sans-serif;color:var(--n);text-decoration:none}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(#e6eef9,var(--s));padding:32px 0 175px}
+.hero>svg{position:absolute;left:0;width:100%;pointer-events:none}
+.cy{bottom:0;height:170px}
+.cw{position:relative;z-index:1}
+.hero h1{font-size:clamp(24px,6.4vw,46px);max-width:900px}
+.sub{font-size:18px;font-weight:700;color:var(--n);max-width:720px;margin:14px 0 22px}
+.fa,.ba,.g{display:grid;gap:12px}
+.fa{margin-bottom:14px}
+.fa div{background:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 4px 16px rgba(0,59,102,.12)}
+.fa b{display:block;font:700 28px/1.1 Oswald,'Arial Narrow',sans-serif;color:var(--n)}
+.fa span{font-size:14px}
+@media(min-width:480px){.ba{grid-template-columns:1fr 1fr}}
+@media(min-width:640px){.fa{grid-template-columns:repeat(3,1fr)}.g.g2,.g.g3{grid-template-columns:1fr 1fr}}
+@media(min-width:768px){.hero{padding-top:56px}.cy{height:auto;aspect-ratio:1200/250}.hero{padding-bottom:calc(20.8vw + 24px)}}
+@media(min-width:992px){.ba{grid-template-columns:repeat(4,1fr)}.g.g3{grid-template-columns:repeat(3,1fr)}}
+/* cards */
+.g{gap:16px}
+.cd{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:20px;box-shadow:0 2px 10px rgba(0,59,102,.06)}
+.cd h3{font:700 18px/1.3 Manrope,sans-serif;color:var(--n);margin-bottom:8px}
+.cd p{margin-bottom:12px;font-size:15px}
+.cd p:last-child{margin-bottom:0}
+.sv svg{width:40px;height:40px;stroke:var(--n);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+/* forms */
+label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;font:inherit;font-size:16px;border:1.5px solid #b9c9de;border-radius:12px;background:#fff;color:var(--t);-webkit-appearance:none;appearance:none}
+select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23003B66' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:40px}
+textarea{min-height:110px;resize:vertical}
+.fg{display:grid;gap:16px}
+.r2{display:grid;gap:16px}
+@media(min-width:576px){.r2{grid-template-columns:2fr 1fr}}
+.ck{display:flex;gap:12px;align-items:flex-start;min-height:44px;font-weight:500;font-size:15px}
+input[type=checkbox]{-webkit-appearance:checkbox;appearance:auto;width:24px;height:24px;min-height:0;flex:none;margin:2px 0 0;accent-color:var(--n)}
+.gen{display:grid;gap:24px}
+@media(min-width:768px){.gen,.rq{grid-template-columns:1fr 1fr}.rq{display:grid;gap:24px;align-items:start}}
+.qb{text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+#qr{background:#fff;padding:14px;border:1px solid var(--bd);border-radius:14px;display:inline-block;line-height:0;max-width:100%}
+#qr{width:min(100%,330px)}#qr svg{display:block;width:100%;height:auto}
+.qb p{font-size:14px;color:#4a5c6e}
+summary{cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;color:var(--n);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;flex:none}
+details[open]>summary::after{content:"–"}
+details>div{padding-top:8px}
+dl{margin:0 0 16px;display:grid;gap:8px}
+dt{font-size:13px;color:var(--b);font-weight:600}
+dd{margin:0;font-weight:600}
+.ac{margin-bottom:12px}
+/* meters */
+.rule{display:flex;gap:16px;align-items:center;background:linear-gradient(120deg,var(--n),var(--b));color:#fff;border-radius:16px;padding:20px;margin-bottom:20px}
+.rule .os{font-size:40px;color:#fff;flex:none}
+/* houses */
+.sw{position:relative;margin-bottom:12px}
+.sw input{padding-right:52px}
+.sw button{position:absolute;right:2px;top:2px;width:44px;height:44px;border:0;background:none;font-size:24px;color:var(--n);cursor:pointer}
+#cnt{font-size:14px;color:#4a5c6e;margin-bottom:12px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th{background:var(--n);color:#fff;text-align:left;padding:12px 14px;font-size:14px}
+td{padding:12px 14px;border-bottom:1px solid #e1e9f3}
+td:first-child{font-weight:700;color:var(--n)}
+@media(max-width:767px){thead{display:none}table,tbody,tr,td{display:block;background:none}
+tr{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:6px 14px;margin-bottom:12px}
+td{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border:0;text-align:right}
+td::before{content:attr(data-l);font-weight:600;color:var(--b);text-align:left;flex:none;font-size:14px}}
+/* modal, toast */
+.md{position:fixed;inset:0;z-index:100;background:rgba(0,20,40,.6);display:none;place-items:center;padding:16px}
+.md.on{display:grid}
+.mb{background:#fff;border-radius:18px;padding:28px 22px;max-width:420px;width:100%;text-align:center}
+.mb h3{font:700 26px/1.2 Oswald,'Arial Narrow',sans-serif;color:var(--n);margin-bottom:10px}
+.mb p{margin-bottom:20px}
+.ts{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--n);color:#fff;padding:12px 18px;border-radius:12px;opacity:0;transition:.3s;z-index:120;pointer-events:none;max-width:90vw;font-weight:600}
+.ts.on{opacity:1;transform:translate(-50%,0)}
+/* footer */
+footer{background:#071E36;color:#fff;padding:48px 0 calc(28px + env(safe-area-inset-bottom,0px));--lr:#fff;--lt:#071E36;--ls:#3B66A3}
+footer a{color:#fff}
+footer .lo{color:#fff;margin-bottom:16px}footer .lo small{color:#a9c1e6}
+footer h3{font:700 20px/1.2 Oswald,'Arial Narrow',sans-serif;margin-bottom:10px}
+.fgd{display:grid;gap:28px;margin-bottom:28px}
+@media(min-width:992px){.fgd{grid-template-columns:1fr 1fr 1fr}}
+.pl{display:flex;flex-direction:column;justify-content:center;min-height:48px;text-decoration:none;margin-bottom:4px}
+.pl small{opacity:.75;font-size:13px}.pl b{font-size:18px}
+.ml{display:inline-flex;align-items:center;min-height:44px}
+.ch{display:flex;gap:10px;flex-wrap:wrap}
+.ch .b{width:auto;flex:1 1 150px;gap:8px}
+.ch .b.vk{background:var(--r);border-color:rgba(255,255,255,.35)}
+.ch svg{width:22px;height:22px;fill:currentColor;flex:none}
+iframe{display:block;width:100%;height:320px;border:0;border-radius:14px;background:#dbe5f1}
+.cp{margin-top:20px;font-size:13px;opacity:.7}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.b.a{background:var(--d)}
+.hero h1{color:var(--d)}
+.ind{display:block;padding:14px 18px;border-radius:14px;font-weight:700;margin-bottom:16px;color:#fff}
+.ind.on{background:linear-gradient(120deg,#0E7C66,#1B4F8A)}.ind.off{background:var(--b)}
+.sm{min-height:44px;padding:0 14px;border-radius:10px;border:0;font:700 14px Manrope,sans-serif;color:#fff;background:var(--r);cursor:pointer}
+.sm.o{background:#fff;color:var(--n);border:1.5px solid var(--n)}
+td.ac2{white-space:nowrap}td.ac2 .sm{margin-right:6px}
+@media(max-width:767px){td.ac2{display:flex;gap:8px}td.ac2::before{content:none}td.ac2 .sm{flex:1;margin:0}}
+.pr{display:flex;align-items:center;justify-content:space-between;gap:10px}.pr .pl{margin:0}
+.sm.cb{background:transparent;border:1.5px solid rgba(255,255,255,.4)}
+.pp{position:fixed;top:calc(var(--ht) + 8px);right:12px;left:12px;max-width:340px;margin-left:auto;background:#fff;border:1px solid var(--bd);border-radius:16px;padding:18px 16px 16px;box-shadow:0 12px 32px rgba(0,43,77,.3);z-index:80}
+.pp[hidden]{display:none}
+.ppt{font-weight:700;color:var(--n);padding-right:40px;margin-bottom:4px}
+.ppx{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:none;font-size:28px;color:var(--n);cursor:pointer}
+.pp .b{margin-top:8px}
+.mp svg{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #1d4472}
+.mbt{display:grid;gap:10px;margin-top:12px}.mbt .b{border-color:rgba(255,255,255,.3);min-height:52px}
+@media(min-width:576px){.mbt{grid-template-columns:1fr 1fr}}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lg" viewBox="0 0 120 66"><ellipse cx="60" cy="42" rx="58" ry="23" style="fill:var(--lr,#003B66)"/><ellipse cx="60" cy="42" rx="51" ry="17" fill="none" stroke="#4772B8" stroke-width="1.2"/><path style="fill:var(--ls,#9CC7EE)" d="M26 22l20-6v42l-20-6zM94 22l-20-6v42l20-6z"/><path style="fill:var(--lt,#fff)" d="M48 12l12-6 12 6v46l-12 6-12-6z"/><path style="stroke:var(--lr,#003B66)" fill="none" stroke-width="1.5" d="M48 18l12-6 12 6M48 24l12-6 12 6M48 30l12-6 12 6M48 36l12-6 12 6M48 42l12-6 12 6M48 48l12-6 12 6M48 54l12-6 12 6M26 28l20-6M26 34l20-6M26 40l20-6M26 46l20-6M26 52l20-6M94 28l-20-6M94 34l-20-6M94 40l-20-6M94 46l-20-6M94 52l-20-6"/></symbol>
+<symbol id="ch" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6 2 11.2c0 2.8 1.3 5.2 3.4 6.9V22l3.6-2c1 .3 2 .4 3 .4 5.5 0 10-4 10-9.2S17.500 2 12 2z"/></symbol></svg>
+
+<header><div class="c">
+<a class="lo" href="#top" aria-label="ООО УК ДЕКОМ-1"><svg viewBox="0 0 120 66"><use href="#lg"/></svg><span><b>ООО УК ДЕКОМ-1</b><small>Управляющая компания • Архангельск</small></span></a>
+<nav id="nav">
+<a href="#pay">Оплата и QR-код</a><a href="#meters">Показания</a><a href="#houses">Дома</a><a href="#services">Услуги</a><a href="#request">Заявка</a><a href="#docs">Документы</a><a href="#contacts">Контакты</a>
+<a class="nph" href="tel:+78182696108">Аварийная 24/7: +7 (8182) 69-61-08</a>
+</nav>
+<a class="hp" id="hpb" href="tel:+78182696108" aria-label="Аварийная служба 24/7"><i><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.200a1 1 0 011-.25 11 11 0 003.400.55 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.500a1 1 0 011 1c0 1.200.2 2.300.55 3.400a1 1 0 01-.25 1z"/></svg></i><span class="hpt"><small>Аварийная 24/7</small><b>+7 (8182) 69-61-08</b></span></a>
+<button class="bg" id="bg" aria-label="Меню" aria-expanded="false"><i></i><i></i><i></i></button>
+<div class="pp" id="pp" hidden role="dialog" aria-label="Аварийная служба 24/7"><button class="ppx" id="ppx" type="button" aria-label="Закрыть">×</button><p class="ppt">Аварийно-диспетчерская служба 24/7</p><a class="tel" href="tel:+78182696108">+7 (8182) 69-61-08</a><button class="b n" type="button" data-cp="+7 (8182) 69-61-08">Скопировать номер</button><a class="b o" href="tel:+78182696108">Позвонить</a></div>
+<div class="ov" id="ov"></div>
+</div></header>
+
+<main id="top">
+<section class="hero" style="scroll-margin-top:0">
+<svg class="cy" viewBox="0 0 1200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>
+<pattern id="w1" width="18" height="22" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="9" height="11" fill="#E8EFF7" opacity=".85"/></pattern>
+<pattern id="w2" width="36" height="42" patternUnits="userSpaceOnUse"><rect x="7" y="8" width="20" height="26" fill="#E8EFF7" opacity=".85"/></pattern>
+<g id="b1"><rect x="450" y="150" width="70" height="80"/><rect x="540" y="110" width="70" height="120"/><rect x="620" y="30" width="80" height="200"/><rect x="850" y="75" width="64" height="155"/><rect x="926" y="25" width="70" height="205"/><rect x="1005" y="95" width="60" height="135"/><rect x="1075" y="60" width="125" height="170"/></g>
+<g id="b2"><rect x="705" y="50" width="140" height="180"/></g></defs>
+<use href="#b1" fill="#4772B8"/><use href="#b1" fill="url(#w1)"/><use href="#b2" fill="#3B66A3"/><use href="#b2" fill="url(#w2)"/>
+<g fill="#3B66A3"><path d="M30 215v-45h60v45zM24 172l36-24 36 24z"/><ellipse cx="275" cy="170" rx="14" ry="38"/><ellipse cx="310" cy="182" rx="12" ry="30"/></g>
+<path d="M130 215v-70h95v70z" fill="#4772B8"/><path d="M122 148l55-30 55 30z" fill="#3B66A3"/>
+<g fill="#E8EFF7" opacity=".85"><rect x="148" y="158" width="14" height="16"/><rect x="190" y="158" width="14" height="16"/><rect x="148" y="188" width="14" height="16"/><rect x="190" y="188" width="14" height="16"/><rect x="45" y="182" width="12" height="14"/><rect x="65" y="182" width="12" height="14"/></g>
+<path d="M0 208Q300 192 600 204T1200 196V250H0z" fill="#2c4f86"/>
+<path d="M0 224Q300 210 600 220T1200 212M0 237Q300 225 600 233T1200 227" stroke="#4772B8" stroke-width="2" fill="none" opacity=".6"/>
+<g stroke="#1f3f70" stroke-width="3" fill="none"><path d="M375 208V150M360 150h30M770 204V148M756 148h28M110 215V118M92 130h36M96 140h28"/></g><g fill="#E8EFF7"><circle cx="360" cy="152" r="4"/><circle cx="390" cy="152" r="4"/><circle cx="756" cy="150" r="4"/><circle cx="784" cy="150" r="4"/></g>
+<g fill="#1f3f70"><rect x="560" y="188" width="72" height="20" rx="8"/><path d="M572 188l9-14h30l9 14z"/><rect x="1015" y="176" width="140" height="40" rx="6"/></g>
+<g fill="#16305a"><circle cx="580" cy="210" r="8"/><circle cx="614" cy="210" r="8"/><circle cx="1040" cy="218" r="9"/><circle cx="1128" cy="218" r="9"/></g>
+<g fill="#9fbfe6"><rect x="1026" y="184" width="20" height="16"/><rect x="1054" y="184" width="20" height="16"/><rect x="1082" y="184" width="20" height="16"/><rect x="1110" y="184" width="20" height="16"/><rect x="584" y="180" width="12" height="8"/><rect x="600" y="180" width="12" height="8"/></g>
+<g stroke="#9fbfe6" stroke-width="2.5" fill="none"><circle cx="420" cy="214" r="9"/><circle cx="446" cy="214" r="9"/><path d="M420 214l10-14h12l4 14M430 200l-4-10"/></g><circle cx="432" cy="186" r="4" fill="#9fbfe6"/></svg>
+<div class="c cw">
+<h1>ООО УК „ДЕКОМ-1“ — надёжное управление и обслуживание домов в Архангельске</h1>
+<p class="sub">Профессиональная эксплуатация жилищного фонда с 2014 года. Собственная круглосуточная аварийно-диспетчерская служба.</p>
+<div class="fa"><div><b>С 2014 года</b><span>работаем в Архангельске</span></div><div><b>16 домов</b><span>146 304 м² в управлении</span></div><div><b>24/7 АДС</b><span>собственная аварийная служба</span></div></div>
+<div class="ba">
+<a class="b a" href="#request">Оставить заявку в диспетчерскую</a>
+<a class="b n" href="#pay">Оплатить по QR-коду / Показания</a>
+<a class="b bl" href="https://max.ru/id2901244782_biz" target="_blank" rel="noopener">Написать в МАКС</a>
+<a class="b bl" href="https://vk.com/ukdekom" target="_blank" rel="noopener">Группа ВКонтакте</a>
+</div></div></section>
+
+<section id="pay"><div class="c">
+<h2>Оплата ЖКУ и QR-код</h2><p class="lead">Отсканируйте готовый QR-код или укажите дом, лицевой счёт и сумму — код обновится.</p>
+<div class="cd gen">
+<form id="qf" novalidate class="fg">
+<div><label for="hs">Дом</label><select id="hs"></select></div>
+<div><label for="acc">Лицевой счёт или № квартиры</label><input id="acc" inputmode="numeric" autocomplete="off" placeholder="Например, 1234567 или 45"></div>
+<div><label for="sum">Сумма оплаты, ₽</label><input id="sum" inputmode="decimal" autocomplete="off" placeholder="4500"></div>
+<button class="b n" id="qb" type="button">Сформировать QR-код</button>
+</form>
+<div class="qb"><div id="qr"></div><p>Наведите камеру в приложении СберБанк Онлайн, ВТБ, Т-Банк или любого банка РФ</p></div>
+</div>
+<h3 class="os" style="font-size:24px;margin:36px 0 16px">Все способы оплаты квитанций</h3>
+<div class="g g3">
+<div class="cd"><h3>По QR-коду или ИНН в банках</h3><p>Оплата по реквизитам ООО УК «ДЕКОМ-1» (ИНН 2901244782) в СберБанк Онлайн, ВТБ, Т-Банк и других банках.</p><button class="b n" data-cp="2901244782" data-m="ИНН скопирован">Скопировать ИНН 2901244782</button></div>
+<div class="cd"><h3>ГИС ЖКХ и «Госуслуги Дом»</h3><p>Официальный портал и мобильное приложение для оплаты и контроля начислений.</p><a class="lk" href="https://dom.gosuslugi.ru" target="_blank" rel="noopener">dom.gosuslugi.ru</a></div>
+<div class="cd"><h3>АО «Центр расчётов»</h3><p>Личный кабинет жильца Архангельска: квитанции и онлайн-оплата.</p><a class="lk" href="https://eclient.cr29.ru" target="_blank" rel="noopener">eclient.cr29.ru</a></div>
+<div class="cd"><h3>Картой без регистрации</h3><p>Через платёжные сервисы «ВсеПлатежи» и «ПлатиУслуги» по лицевому счёту.</p><a class="lk" href="https://vp.ru/providers/free_conf_fc_2901244782/" target="_blank" rel="noopener">Оплатить на «ВсеПлатежи»</a></div>
+<div class="cd"><h3>Банки и Почта России</h3><p>Наличными или картой по бумажной квитанции в любом отделении Архангельска.</p></div>
+</div>
+<details class="cd ac" style="margin-top:16px"><summary>Показать полные банковские реквизиты</summary><div><dl id="rq"></dl><button class="b o" id="ca" type="button">Скопировать все реквизиты</button></div></details>
+</div></section>
+
+<section id="meters" class="alt"><div class="c">
+<h2>Передача показаний счётчиков</h2>
+<div class="ind" id="ind" role="status"></div>
+<div class="rule"><span class="os">15–23</span><p>Показания индивидуальных приборов учёта (ХВС, ГВС, электроэнергия) принимаются <b>ежемесячно с 15 по 23 число</b>.</p></div>
+<div class="g g3">
+<div class="cd"><h3>По телефону приёма показаний</h3><a class="tel" href="tel:+78182689666">+7 (8182) 68-96-66</a> <button class="sm o" type="button" data-cp="+7 (8182) 68-96-66">Копировать</button></div>
+<div class="cd"><h3>«Госуслуги Дом» или ГИС ЖКХ</h3><a class="lk" href="https://dom.gosuslugi.ru" target="_blank" rel="noopener">dom.gosuslugi.ru</a></div>
+<div class="cd"><h3>Личные кабинеты РСО</h3><a class="lk" href="https://eclient.cr29.ru" target="_blank" rel="noopener">АО «Центр расчётов»</a><br><a class="lk" href="https://tgc2-energo.ru" target="_blank" rel="noopener">ТГК-2 Энергосбыт</a></div>
+</div></div></section>
+
+<section id="houses"><div class="c">
+<h2>Дома в управлении</h2><p class="lead">Найдите свой дом по улице или номеру.</p>
+<div class="sw"><input id="q" type="search" placeholder="Улица или номер дома" aria-label="Поиск дома" autocomplete="off"><button id="x" type="button" aria-label="Очистить поиск" hidden>×</button></div>
+<p id="cnt"></p>
+<div class="tw"><table><thead><tr><th>Адрес</th><th>Год постройки</th><th>Этажей</th><th>Площадь</th><th>Действия</th></tr></thead><tbody id="tb"></tbody></table></div>
+</div></section>
+
+<section id="services" class="alt"><div class="c">
+<h2>Наши услуги</h2><p class="lead">Всё для безопасной и комфортной жизни в доме.</p>
+<div class="g g3">
+<div class="cd sv"><svg viewBox="0 0 24 24"><path d="M4 13a8 8 0 0116 0M4 13v4a2 2 0 002 2h1v-6H4zM20 13v4a2 2 0 01-2 2h-1v-6h3z"/></svg><h3>Аварийно-диспетчерская служба</h3><p>Круглосуточный приём заявок и устранение аварий — 24/7.</p></div>
+<div class="cd sv"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><h3>Обслуживание инженерных систем</h3><p>ХВС, ГВС, отопление, электросети.</p></div>
+<div class="cd sv"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></svg><h3>Содержание и ремонт общего имущества</h3><p>Подъезды, кровля, фасады.</p></div>
+<div class="cd sv"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 5 6 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg><h3>Подготовка к отопительному сезону</h3><p>Обслуживание узлов учёта.</p></div>
+<div class="cd sv"><svg viewBox="0 0 24 24"><path d="M12 2v20M3.300 7l17.400 10M3.300 17L20.700 7"/></svg><h3>Уборка и благоустройство дворов</h3><p>Механизированная уборка снега.</p></div>
+<div class="cd sv"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 14l2 2 4-4"/></svg><h3>Собрания собственников и отчётность</h3><p>Общие собрания и отчётность в ГИС ЖКХ.</p></div>
+</div></div></section>
+
+<section id="request"><div class="c">
+<h2>Заявка в диспетчерскую</h2><p class="lead">Опишите проблему — диспетчер свяжется с вами. При аварии звоните сразу.</p>
+<div class="rq">
+ <script src="https://forms.yandex.ru/_static/embed.js"></script><iframe src="https://forms.yandex.ru/u/6b1335d495add58baedca942?iframe=1" frameborder="0" name="ya-form-6b1335d495add58baedca942" width="650"></iframe>
+<div class="cd"><h3>Срочно? Звоните в АДС 24/7</h3><p><a class="tel" style="color:var(--r)" href="tel:+78182696108">+7 (8182) 69-61-08</a> <button class="sm o" type="button" data-cp="+7 (8182) 69-61-08">Копировать</button></p><p>Почта: <a class="lk" href="mailto:ads-dekom@yandex.ru">ads-dekom@yandex.ru</a></p>
+<div class="g" style="gap:10px"><a class="b bl" href="https://max.ru/id2901244782_biz" target="_blank" rel="noopener">Написать в МАКС</a><a class="b o" href="https://vk.com/ukdekom" target="_blank" rel="noopener">Написать во ВКонтакте</a></div></div>
+</div></div></section>
+
+<section id="docs" class="alt"><div class="c">
+<h2>Раскрытие информации и реквизиты</h2><p class="lead">Сведения об управляющей организации.</p>
+<details class="cd ac" open><summary>Общие сведения и реквизиты</summary><div><dl>
+<dt>Полное наименование</dt><dd>Общество с ограниченной ответственностью УК «ДЕКОМ-1»</dd>
+<dt>Генеральный директор</dt><dd>Деснев Олег Анатольевич</dd>
+<dt>ИНН / КПП / ОГРН</dt><dd>2901244782 / 290101001 / 1142901000813</dd>
+<dt>Юридический адрес</dt><dd>163011, г. Архангельск, ул. Лермонтова, д. 23, стр. 25, пом. 3</dd></dl></div></details>
+<details class="cd ac"><summary>Лицензия на осуществление деятельности</summary><div><p>№ Л045-01002-29/00658528 от 20.04.2015 г., выдана Государственной жилищной инспекцией Архангельской области.</p></div></details>
+<details class="cd ac"><summary>Официальное раскрытие информации</summary><div><p>Информация размещена на портале ГИС ЖКХ.</p><a class="lk" href="https://dom.gosuslugi.ru" target="_blank" rel="noopener">dom.gosuslugi.ru</a></div></details>
+</div></section>
+</main>
+
+<footer id="contacts"><div class="c">
+<a class="lo" href="#top"><svg viewBox="0 0 120 66"><use href="#lg"/></svg><span><b>ООО УК ДЕКОМ-1</b><small>Управляющая компания • Архангельск</small></span></a>
+<div class="fgd">
+<div><h3>Контакты</h3><p>г. Архангельск, пр-кт Ленинградский, д. 161, пом. 52 (1 этаж, вход с торца)</p><br>
+<div class="pr"><a class="pl" href="tel:+78182696108"><small>Аварийно-диспетчерская служба (24/7)</small><b>+7 (8182) 69-61-08</b></a><button class="sm cb" type="button" data-cp="+7 (8182) 69-61-08">Копировать</button></div>
+<div class="pr"><a class="pl" href="tel:+78182689666"><small>Приём показаний счётчиков</small><b>+7 (8182) 68-96-66</b></a><button class="sm cb" type="button" data-cp="+7 (8182) 68-96-66">Копировать</button></div>
+<div class="pr"><a class="pl" href="tel:+78182690677"><small>Приёмная / офис</small><b>+7 (8182) 69-06-77</b></a><button class="sm cb" type="button" data-cp="+7 (8182) 69-06-77">Копировать</button></div></div>
+<div><h3>Почта и режим работы</h3><a class="ml" href="mailto:ads-dekom@yandex.ru">ads-dekom@yandex.ru (диспетчерская)</a><br><a class="ml" href="mailto:ooodekom@yandex.ru">ooodekom@yandex.ru (официальная)</a>
+<p style="margin-top:12px">Пн, Вт, Чт, Пт: 08:00–17:00 (перерыв 12:00–13:00)<br>Среда — неприёмный день<br>Сб, Вс — выходной</p></div>
+<div><h3>Официальные каналы</h3><div class="ch"><a class="b bl" href="https://max.ru/id2901244782_biz" target="_blank" rel="noopener"><svg><use href="#ch"/></svg>МАКС</a><a class="b vk" href="https://vk.com/ukdekom" target="_blank" rel="noopener"><svg><use href="#ch"/></svg>ВКонтакте</a></div></div>
+</div>
+<div class="mp"><svg viewBox="0 0 640 300" role="img" aria-label="Схема проезда: пр-кт Ленинградский, д. 161, пом. 52" font-family="Manrope,Arial,sans-serif" font-weight="700"><rect width="640" height="300" fill="#0C2E52"/>
+<g fill="#12396A"><rect x="16" y="16" width="150" height="104" rx="6"/><rect x="186" y="16" width="130" height="104" rx="6"/><rect x="346" y="16" width="94" height="104" rx="6"/><rect x="480" y="16" width="144" height="104" rx="6"/><rect x="16" y="180" width="150" height="104" rx="6"/><rect x="186" y="180" width="130" height="104" rx="6"/><rect x="346" y="180" width="94" height="104" rx="6"/><rect x="480" y="180" width="144" height="104" rx="6"/></g>
+<g stroke="#2A5B93" fill="none"><path d="M0 150H640" stroke-width="40"/><path d="M331 0V300M460 0V300" stroke-width="22"/></g>
+<path d="M0 150H640" stroke="#7FA3D6" stroke-width="2" stroke-dasharray="14 10" fill="none"/>
+<rect x="350" y="80" width="90" height="38" rx="4" fill="#4772B8"/><rect x="436" y="92" width="6" height="18" fill="#fff"/><text x="432" y="106" text-anchor="end" font-size="14" fill="#fff">вход</text>
+<path d="M395 92c-9-9-14-14-14-21a14 14 0 0128 0c0 7-5 12-14 21z" fill="#fff"/><circle cx="395" cy="71" r="5" fill="#003B66"/>
+<text x="30" y="157" font-size="18" fill="#cfe0f5">пр-кт Ленинградский</text><text x="486" y="157" font-size="18" fill="#cfe0f5">→ центр</text>
+<text x="350" y="210" font-size="20" fill="#fff">Офис ДЕКОМ-1</text><text x="350" y="234" font-size="16" fill="#cfe0f5">д. 161, пом. 52</text><text x="350" y="256" font-size="16" fill="#cfe0f5">1 этаж, вход с торца</text></svg>
+<div class="mbt"><a class="b bl" href="https://yandex.ru/maps/?text=Архангельск,+Ленинградский+проспект,+161" target="_blank" rel="noopener">Открыть в Яндекс.Картах</a><a class="b bl" href="https://2gis.ru/arkhangelsk/search/Ленинградский%20проспект%2C%20161" target="_blank" rel="noopener">Открыть в 2ГИС</a></div></div>
+<p class="cp">© ООО УК «ДЕКОМ-1», Архангельск. ИНН 2901244782</p>
+</div></footer>
+
+<div class="md" id="md"><div class="mb"><h3 id="mt"></h3><p id="mp"></p><button class="b n" id="mc" type="button">Закрыть</button></div></div>
+<div class="ts" id="ts" role="status"></div>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+const $=i=>document.getElementById(i);
+const H=[["пр-кт Ленинградский, д. 360",2011,7,"8 966,7"],["пр-кт Ленинградский, д. 360, корп. 1",2014,9,"9 031,9"],["пр-кт Московский, д. 50, корп. 1",2023,14,"16 350,7"],["пр-кт Московский, д. 52",2016,9,"8 459,8"],["пр-кт Московский, д. 54",2016,9,"8 538,5"],["пр-кт Московский, д. 55, корп. 2",2017,10,"8 756,2"],["пр-кт Московский, д. 55, корп. 4",2018,10,"6 378,2"],["пр-кт Московский, д. 55, корп. 5",2020,10,"9 027,4"],["пр-кт Обводный канал, д. 11",2018,9,"11 298,9"],["ул. Воронина В.И., д. 30, корп. 4",1990,9,"6 427,7"],["ул. Карпогорская, д. 32",2017,9,"14 160,1"],["ул. Клепача, д. 9",1983,5,"4 650,7"],["ул. Никитова, д. 9, корп. 2",1977,9,"12 208"],["ул. Овощная, д. 21",2017,9,"5 748,3"],["ул. Папанина, д. 28, корп. 2",1990,9,"6 581,3"],["ул. Терехина, д. 6, корп. 4",2023,10,"9 719,7"]];
+const RQ=[["Получатель","ООО УК «ДЕКОМ-1»"],["ИНН","2901244782"],["КПП","290101001"],["Расчётный счёт","40702810604000001738"],["Банк","Архангельское отделение № 8637 ПАО Сбербанк"],["БИК","041117601"],["Корр. счёт","30101810100000000601"]];
+$('rq').innerHTML=RQ.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('');
+[["hs","Выберите дом (необязательно)"],["fh","Выберите адрес дома"]].forEach(([id,t])=>{const s=$(id);s.add(new Option(t,""));H.forEach(h=>s.add(new Option(h[0],h[0])))});
+
+/* ===== QR-кодер на чистом JS (Byte/UTF-8, коррекция M, версии 1–20) ===== */
+const EC=[-1,10,16,26,18,24,16,18,22,22,26,30,22,22,24,24,28,28,26,26,26],NB=[-1,1,1,1,2,2,4,4,4,5,5,5,8,9,9,10,10,11,13,14,16];
+const raw=v=>{let r=(16*v+128)*v+64;if(v>1){const a=(v/7|0)+2;r-=(25*a-10)*a-55;if(v>6)r-=36}return r>>3};
+const mul=(x,y)=>{let z=0;for(let i=7;i>=0;i--){z=(z<<1)^((z>>>7)*285);z^=((y>>>i)&1)*x}return z};
+function rs(d,n){const g=Array(n).fill(0);g[n-1]=1;let r=1;for(let i=0;i<n;i++){for(let j=0;j<n;j++){g[j]=mul(g[j],r);if(j+1<n)g[j]^=g[j+1]}r=mul(r,2)}
+const e=Array(n).fill(0);for(const b of d){const f=b^e.shift();e.push(0);g.forEach((c,i)=>e[i]^=mul(c,f))}return e}
+function qrm(txt){
+const d=[...new TextEncoder().encode(txt)];let v=1;
+for(;;v++){if(v>20)throw 0;if(raw(v)-EC[v]*NB[v]>=Math.ceil((4+(v<10?8:16)+d.length*8)/8))break}
+const dc=raw(v)-EC[v]*NB[v],bits=[],put=(x,n)=>{for(let i=n-1;i>=0;i--)bits.push((x>>>i)&1)};
+put(4,4);put(d.length,v<10?8:16);d.forEach(b=>put(b,8));
+put(0,Math.min(4,dc*8-bits.length));while(bits.length%8)bits.push(0);
+for(let p=0xEC;bits.length<dc*8;p^=0xFD)put(p,8);
+const cw=[];for(let i=0;i<bits.length;i+=8)cw.push(parseInt(bits.slice(i,i+8).join(''),2));
+const nb=NB[v],el=EC[v],rc=raw(v),ns=nb-rc%nb,sl=(rc/nb)|0,bl=[];
+for(let i=0,k=0;i<nb;i++){const dt=cw.slice(k,k+sl-el+(i<ns?0:1));k+=dt.length;const e=rs(dt,el);if(i<ns)dt.push(0);bl.push(dt.concat(e))}
+const out=[];for(let i=0;i<bl[0].length;i++)bl.forEach((b,j)=>{if(i!=sl-el||j>=ns)out.push(b[i])});
+const n=17+4*v,m=[...Array(n)].map(()=>Array(n).fill(false)),f=[...Array(n)].map(()=>Array(n).fill(false));
+const sf=(x,y,c)=>{m[y][x]=c;f[y][x]=true};
+for(let i=0;i<n;i++){sf(6,i,i%2==0);sf(i,6,i%2==0)}
+const fd=(x,y)=>{for(let dy=-4;dy<=4;dy++)for(let dx=-4;dx<=4;dx++){const q=Math.max(Math.abs(dx),Math.abs(dy)),X=x+dx,Y=y+dy;if(X>=0&&X<n&&Y>=0&&Y<n)sf(X,Y,q!=2&&q!=4)}};
+fd(3,3);fd(n-4,3);fd(3,n-4);
+const na=v>1?(v/7|0)+2:0,st=v==32?26:Math.ceil((v*4+4)/(na*2-2))*2,ap=[6];for(let p=n-7;ap.length<na;p-=st)ap.splice(1,0,p);
+for(let i=0;i<na;i++)for(let j=0;j<na;j++)if(!((i==0&&j==0)||(i==0&&j==na-1)||(i==na-1&&j==0)))for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++)sf(ap[i]+dx,ap[j]+dy,Math.max(Math.abs(dx),Math.abs(dy))!=1);
+const fb=k=>{let r=k;for(let i=0;i<10;i++)r=(r<<1)^((r>>>9)*0x537);const b=((k<<10)|r)^0x5412,g=i=>((b>>>i)&1)==1;
+for(let i=0;i<=5;i++)sf(8,i,g(i));sf(8,7,g(6));sf(8,8,g(7));sf(7,8,g(8));for(let i=9;i<15;i++)sf(14-i,8,g(i));
+for(let i=0;i<8;i++)sf(n-1-i,8,g(i));for(let i=8;i<15;i++)sf(8,n-15+i,g(i));sf(8,n-8,true)};
+if(v>6){let r=v;for(let i=0;i<12;i++)r=(r<<1)^((r>>>11)*0x1F25);const b=(v<<12)|r;for(let i=0;i<18;i++){const c=((b>>>i)&1)==1,a=n-11+i%3,q=(i/3)|0;sf(a,q,c);sf(q,a,c)}}
+fb(0);
+let k=0;for(let r=n-1;r>=1;r-=2){if(r==6)r=5;for(let vt=0;vt<n;vt++)for(let j=0;j<2;j++){const x=r-j,y=((r+1)&2)==0?n-1-vt:vt;if(!f[y][x]&&k<out.length*8){m[y][x]=((out[k>>>3]>>>(7-(k&7)))&1)==1;k++}}}
+const mk=[(x,y)=>(x+y)%2==0,(x,y)=>y%2==0,(x,y)=>x%3==0,(x,y)=>(x+y)%3==0,(x,y)=>((x/3|0)+(y>>1))%2==0,(x,y)=>x*y%2+x*y%3==0,(x,y)=>(x*y%2+x*y%3)%2==0,(x,y)=>((x+y)%2+x*y%3)%2==0];
+const ma=t=>{for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(!f[y][x]&&mk[t](x,y))m[y][x]=!m[y][x]};
+const pn=()=>{let p=0;const L=[];for(let y=0;y<n;y++){L.push(m[y].map(Number).join(''));L.push(m.map(r=>+r[y]).join(''))}
+for(const s of L){(s.match(/0{5,}|1{5,}/g)||[]).forEach(r=>p+=r.length-2);p+=40*(s.match(/(?=10111010000|00001011101)/g)||[]).length}
+for(let y=0;y<n-1;y++)for(let x=0;x<n-1;x++){const c=m[y][x];if(c==m[y][x+1]&&c==m[y+1][x]&&c==m[y+1][x+1])p+=3}
+let q=0;m.forEach(r=>r.forEach(c=>q+=c));return p+10*(Math.ceil(Math.abs(q*20-n*n*10)/(n*n))-1)};
+let bt=0,bp=1e9;for(let t=0;t<8;t++){ma(t);fb(t);const p=pn();if(p<bp){bp=p;bt=t}ma(t)}
+ma(bt);fb(bt);return m}
+function qsvg(m){const n=m.length,q=4;let d='';m.forEach((r,y)=>{let x=0;while(x<n){if(r[x]){let e=x;while(e<n&&r[e])e++;d+=`M${x+q} ${y+q}h${e-x}v1h-${e-x}z`;x=e}else x++}});
+return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n+2*q} ${n+2*q}" shape-rendering="crispEdges" role="img" aria-label="QR-код для оплаты ЖКУ"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#000"/></svg>`}
+
+/* ===== Генератор платёжного QR (ГОСТ Р 56042-2014) ===== */
+const B="ST00012|Name=ООО УК ДЕКОМ-1|PersonalAcc=40702810604000001738|BankName=АРХАНГЕЛЬСКОЕ ОТДЕЛЕНИЕ N 8637 ПАО СБЕРБАНК|BIC=041117601|CorrespAcc=30101810100000000601|PayeeINN=2901244782|KPP=290101001";
+function qr(){
+const cl=i=>$(i).value.replace(/[|=]/g,' ').trim();
+let a=cl('acc'),h=$('hs').value,s=parseFloat($('sum').value.replace(/\s/g,'').replace(',','.')),t=B,ad=h?'Архангельск, '+h:'';
+if(/^\d{1,4}$/.test(a)){ad=(ad||'Архангельск')+', кв. '+a;a=''}
+if(a)t+='|PersAcc='+a;if(ad)t+='|PayerAddress='+ad;if(s>0)t+='|Sum='+Math.round(s*100);t+='|Purpose=Оплата ЖКУ';
+try{$('qr').innerHTML=qsvg(qrm(t))}catch(e){$('qr').textContent='Слишком длинные данные для QR-кода. Сократите номер счёта.'}}
+$('qb').onclick=()=>{qr();T('QR-код обновлён')};
+$('qf').onsubmit=e=>{e.preventDefault();qr();T('QR-код обновлён')};
+
+/* ===== Уведомление и копирование ===== */
+function T(m){const e=$('ts');e.textContent=m;e.classList.add('on');clearTimeout(T.i);T.i=setTimeout(()=>e.classList.remove('on'),2200)}
+function cp(t){const ok=()=>T('Скопировано'),fb=()=>{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0;font-size:16px';document.body.appendChild(a);a.select();a.setSelectionRange(0,9999);try{document.execCommand('copy');ok()}catch(e){T('Не удалось скопировать')}a.remove()};
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,fb);else fb()}
+document.querySelectorAll('[data-cp]').forEach(b=>b.onclick=()=>cp(b.dataset.cp));
+$('ca').onclick=()=>cp(RQ.map(r=>r[0]+': '+r[1]).join('\n'));
+
+/* ===== Индикатор приёма показаний ===== */
+const dd=new Date().getDate(),op=dd>=15&&dd<=23,ind=$('ind');
+ind.className='ind '+(op?'on':'off');ind.textContent=op?'Приём показаний открыт (с 15 по 23 число)':'Ближайший приём показаний откроется 15 числа';
+
+/* ===== Дома: поиск и быстрые кнопки ===== */
+const nm=s=>s.toLowerCase().replace(/ё/g,'е');
+function rd(){const v=$('q').value,k=nm(v.trim());$('x').hidden=!v;const r=[];
+H.forEach((h,i)=>{if(nm(h[0].replace('пр-кт','проспект пр-кт').replace('ул.','улица ул.')).includes(k))r.push(i)});
+$('tb').innerHTML=r.map(i=>{const h=H[i];return `<tr><td data-l="Адрес">${h[0]}</td><td data-l="Год постройки">${h[1]}</td><td data-l="Этажей">${h[2]}</td><td data-l="Площадь">${h[3]} м²</td><td class="ac2"><button class="sm" type="button" data-t="p" data-i="${i}">Оплатить</button><button class="sm o" type="button" data-t="r" data-i="${i}">Заявка</button></td></tr>`}).join('');
+$('cnt').textContent=r.length?`Домов: ${r.length} из ${H.length}`:'Ничего не найдено. Попробуйте другую улицу или номер.'}
+$('q').oninput=rd;$('x').onclick=()=>{$('q').value='';rd();$('q').focus()};rd();
+$('tb').onclick=e=>{const b=e.target.closest('button');if(!b)return;const p=b.dataset.t=='p';$(p?'hs':'fh').value=H[b.dataset.i][0];if(p)qr();$(p?'pay':'request').scrollIntoView({behavior:'smooth'});T(p?'Дом выбран в генераторе QR-кода':'Дом выбран в форме заявки')};
+
+/* ===== Телефон, форма ===== */
+$('ph').oninput=e=>{const p=e.target;let d=p.value.replace(/\D/g,'');if(d[0]=='7'||d[0]=='8')d=d.slice(1);d=d.slice(0,10);let r='+7 ('+d.slice(0,3);if(d.length>3)r+=') '+d.slice(3,6);if(d.length>6)r+='-'+d.slice(6,8);if(d.length>8)r+='-'+d.slice(8,10);p.value=d?r:''};
+const md=$('md');
+$('rf').onsubmit=e=>{e.preventDefault();const f=e.target,bt=f.querySelector('[type=submit]');bt.disabled=true;
+fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+.then(r=>{if(!r.ok)throw 0;$('mt').textContent='Заявка отправлена';$('mp').textContent='Диспетчер свяжется с вами в ближайшее время. При аварии звоните: +7 (8182) 69-61-08.';f.reset()})
+.catch(()=>{$('mt').textContent='Не удалось отправить';$('mp').textContent='Позвоните в диспетчерскую +7 (8182) 69-61-08 или напишите на ads-dekom@yandex.ru.'})
+.finally(()=>{bt.disabled=false;md.classList.add('on')})};
+$('mc').onclick=()=>md.classList.remove('on');md.onclick=e=>{if(e.target===md)md.classList.remove('on')};
+
+/* ===== Меню и окно телефона АДС ===== */
+const bg=$('bg'),pp=$('pp'),hb=$('hpb');
+function tg(o){document.body.classList.toggle('lock',o);bg.setAttribute('aria-expanded',o)}
+bg.onclick=()=>{pp.hidden=true;tg(!document.body.classList.contains('lock'))};
+$('ov').onclick=()=>tg(false);
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>tg(false)));
+hb.addEventListener('click',()=>{tg(false);pp.hidden=false});
+$('ppx').onclick=()=>{pp.hidden=true};
+document.addEventListener('click',e=>{if(!pp.hidden&&!pp.contains(e.target)&&!hb.contains(e.target))pp.hidden=true});
+addEventListener('keydown',e=>{if(e.key==='Escape'){tg(false);pp.hidden=true;md.classList.remove('on')}});
+addEventListener('resize',()=>{if(innerWidth>=992)tg(false)});
+qr();
+});
+</script>
+</body></html>
